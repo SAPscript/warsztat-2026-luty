@@ -1,0 +1,81 @@
+[
+  {
+    "changedTime": "2026-12-28T09:41:50.282684+00:00",
+    "createdTime": "2026-12-28T09:41:30.353918+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/7d35183e-4c87-453d-9b80-415c3605596a/resourceGroups/epamplay-ai-willbeback-rg-we-dev/providers/Microsoft.Storage/storageAccounts/stworkshopstep1dev001",
+    "identity": null,
+    "kind": "StorageV2",
+    "location": "westeurope",
+    "managedBy": null,
+    "name": "stworkshopstep1dev001",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "epamplay-ai-willbeback-rg-we-dev",
+    "sku": {
+      "capacity": null,
+      "family": null,
+      "model": null,
+      "name": "Standard_LRS",
+      "size": null,
+      "tier": "Standard"
+    },
+    "tags": {
+      "costCenter": "CC1000",
+      "deployedBy": "url|name|tool",
+      "envType": "dev",
+      "owner": "platform-team",
+      "project": "bicep-workshop"
+    },
+    "type": "Microsoft.Storage/storageAccounts"
+  },
+  {
+    "changedTime": "2026-12-28T09:41:35.684393+00:00",
+    "createdTime": "2026-12-28T09:41:30.457239+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/7d35183e-4c87-453d-9b80-415c3605596a/resourceGroups/epamplay-ai-willbeback-rg-we-dev/providers/Microsoft.Network/virtualNetworks/vnet-workshop-step1-dev-we-001",
+    "identity": null,
+    "kind": null,
+    "location": "westeurope",
+    "managedBy": null,
+    "name": "vnet-workshop-step1-dev-we-001",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "epamplay-ai-willbeback-rg-we-dev",
+    "sku": null,
+    "tags": {
+      "costCenter": "CC1000",
+      "deployedBy": "url|name|tool",
+      "envType": "dev",
+      "owner": "platform-team",
+      "project": "bicep-workshop"
+    },
+    "type": "Microsoft.Network/virtualNetworks"
+  },
+  {
+    "changedTime": "2026-12-28T09:41:39.711391+00:00",
+    "createdTime": "2026-12-28T09:41:39.615968+00:00",
+    "extendedLocation": null,
+    "id": "/subscriptions/7d35183e-4c87-453d-9b80-415c3605596a/resourceGroups/epamplay-ai-willbeback-rg-we-dev/providers/Microsoft.Network/networkInterfaces/nic-workshop-step1-dev-we-001",
+    "identity": null,
+    "kind": "Regular",
+    "location": "westeurope",
+    "managedBy": null,
+    "name": "nic-workshop-step1-dev-we-001",
+    "plan": null,
+    "properties": null,
+    "provisioningState": "Succeeded",
+    "resourceGroup": "epamplay-ai-willbeback-rg-we-dev",
+    "sku": null,
+    "tags": {
+      "costCenter": "CC1000",
+      "deployedBy": "url|name|tool",
+      "envType": "dev",
+      "owner": "platform-team",
+      "project": "bicep-workshop"
+    },
+    "type": "Microsoft.Network/networkInterfaces"
+  }
+]
